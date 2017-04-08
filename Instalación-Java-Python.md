@@ -29,3 +29,31 @@ De igual manera esperamos y escribimos: make install.
 Para finalizar comprobamos que funcione correctamente y volvemos: /usr/local/bin/python3.5
 
 ![](https://spaces.hightail.com/space/kdsJQ/files/fi-375ce82e-0b1b-4796-8e1d-d8d8bd0827a3/fv-d63ae4f5-ea6e-427d-b495-13d05ee82694/fin.jpg)
+
+# Instalación Java
+Vamos a instalar Java 8, en los sistemas operativos de Windows y Linux, que es la versión que se encuentra disponible en su página oficial.
+## Java
+Es un lenguaje un poco más complejo y difícil de entender, el cuál  se usa más frecuentemente para el desarrollo de aplicaciones.
+### Instalación en Windows
+Primeramente nos dirigimos directamente a la página para descargar: http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html, escogemos la opción de Netbeans y damos "click" en dowloand.
+
+![](https://spaces.hightail.com/space/kdsJQ/files/fi-9e3d4a46-76f8-463d-a565-22e712139cae/fv-c5300452-c469-4b22-b3a1-8c430142a17f/orancle.jpg)
+Aceptamos la licencia, elegimos nuestro sistema operativo que se adapte a nuestro ordenador en este caso Windows de 64 bits.
+
+![](https://spaces.hightail.com/space/kdsJQ/files/fi-f0899eb6-d8e6-492d-9bbc-6152ae5db34e/fv-316f6d5c-b604-4607-8efc-46c0f602453e/ava%20instala.jpg)
+Un vez descargado lo ejecutamos, esperamos a que termine el proceso e instalamos.
+
+![](https://spaces.hightail.com/space/kdsJQ/files/fi-f0899eb6-d8e6-492d-9bbc-6152ae5db34e/fv-a161e799-e672-4c6e-a238-8244773861a2/ava%20instala.jpg)
+Para terminar se creará un acceso directo de NetBeans que es un entorno de desarrollo para realizar nuestras programaciones lo abrimos y comprobamos que funcione.
+![](https://spaces.hightail.com/space/kdsJQ/files/fi-f0899eb6-d8e6-492d-9bbc-6152ae5db34e/fv-0bc0fc4e-919d-4bd1-a121-6c2c0f77e2da/ava%20instala.jpg)
+### Instalación en Linux
+Primeramente nos dirigimos directamente a la página para descargar: http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html, escogemos la opción de Netbeans y damos "click" en dowloand.
+Aceptamos la licencia, elegimos nuestro sistema operativo que se adapte a nuestro ordenador en este caso Linux.
+![](https://spaces.hightail.com/space/kdsJQ/files/fi-f0899eb6-d8e6-492d-9bbc-6152ae5db34e/fv-43abe828-500e-4f2a-b553-aff62c7c8f90/ava%20instala.jpg)
+A continuación abrimos la consola o terminal ingresando como superusuario(root), para evitar problemas con las licencias.
+Cambiamos el directorio en el que deseamos efectuar la instalación: cd nombre_ruta_acceso_directorio.
+Movemos el archivo binario de almacenamiento .tar.gz al directorio actual.
+Desempaquetamos el tarball e instalamos Java: tar zxvf jre-8u73-linux-i586.tar.gz
+Los archivos Java se  suelen instalar en el directorio denominado jre1.8.0_73 en el directorio actual.
+
+Para finalizar Comprobamos que el programa funcione de manera correcta abriendo el acceso directo de NetBeans que se creó.
